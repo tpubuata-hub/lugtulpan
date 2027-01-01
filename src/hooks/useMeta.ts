@@ -1,0 +1,12 @@
+import { useEffect } from 'react';
+
+/** Per-route title, description and canonical. */
+export function useMeta(title: string, description?: string) {
+  useEffect(() => {
+    document.title = title;
+    if (description) document.querySelector('meta[name="description"]')?.setAttribute('content', description);
+    let link = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
+    if (!link) { link = document.createElement('link'); link.rel = 'canonical'; document.head.appendChild(link); }
+    link.href = window.location.origin + window.location.pathname;
+  }, [title, description]);
+}

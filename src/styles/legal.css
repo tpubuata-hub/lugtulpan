@@ -1,0 +1,25 @@
+.legal-page { padding-top: calc(var(--header-h) + 48px); padding-bottom: var(--section); max-width: 900px; display: grid; gap: 20px; overflow-wrap: anywhere; }
+.legal-page .h1 { font-size: clamp(2rem, 5vw, 3.8rem); line-height: 1.15; }
+.legal-page .h3 { margin-top: 12px; }
+.legal-notice { padding: 16px; border: 1px solid var(--line); background: var(--paper-2); }
+.legal-link { padding: 0; border: 0; background: none; text-decoration: underline; text-underline-offset: .2em; text-align: left; }
+.footer__policies { display: flex; flex-wrap: wrap; gap: 16px 24px; padding: 28px 0; border-top: 1px solid var(--line-dark); }
+.footer__policies a, .footer__policies button { font-size: .9rem; }
+.contact-links { display: grid; gap: 10px; margin-top: 12px; overflow-wrap: anywhere; }
+.cookie-banner { position: fixed; bottom: calc(var(--bar-h) + 12px + env(safe-area-inset-bottom, 0px)); left: 12px; right: 12px; z-index: 70; max-width: 900px; margin: auto; padding: clamp(16px, 3vw, 24px); display: grid; gap: 16px; background: var(--white); color: var(--graphite); border: 1px solid var(--line); box-shadow: 0 8px 32px rgb(0 0 0 / .15); max-height: 50vh; overflow-y: auto; }
+.cookie-banner p { margin-top: 8px; font-size: .95rem; }
+.cookie-banner__actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.cookie-banner__actions .btn { padding: 10px; min-height: 44px; white-space: normal; text-align: center; }
+.cookie-banner__actions .link { grid-column: 1 / -1; justify-self: center; }
+@media (max-width: 520px) { .cookie-banner__actions { grid-template-columns: 1fr; } }
+.about__grid--text .about__head, .about__grid--text .about__text { grid-column: 1 / -1; grid-row: auto; max-width: 88ch; }
+.trust__grid--text { grid-template-columns: 1fr; }
+.trust--light .trust__list li { border-color: var(--line); }
+.trust--light .trust__list p { color: var(--ink-soft); }
+.partner--text { grid-template-columns: 1fr; }
+.partner--text .partner__body { width: min(100%, 1120px); margin-inline: auto; }
+.hero__media { background: radial-gradient(ellipse at 70% 22%, #4d6954, transparent 52%), linear-gradient(135deg, #163a28, #10241a 72%); }
+.pship__hero { background: linear-gradient(135deg, #315441, #11241a); padding-top: var(--header-h); }
+.form { display: grid; gap: 20px; }
+
+.demo-notice { padding: 18px 24px; text-align: center; background: #e9eee5; color: #233b30; font-size: 15px; }

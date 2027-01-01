@@ -1,0 +1,764 @@
+[
+  {
+    "slug": "ad-rem",
+    "name": "Ad Rem",
+    "files": [
+      "ad-rem.jpg",
+      "ad-rem-2.jpg"
+    ],
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulpe_%27Ad_Rem%27_im_botanischen_Garten_M%C3%BCnchen-Nymphenburg_01.jpg | https://commons.wikimedia.org/wiki/File:Tulip_Adrem.jpg",
+    "author": "Kritzolina | Netha Hussain",
+    "license": "CC BY-SA 4.0 | CC0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0 | http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "group": "Darwin Hybrid",
+    "colorFamily": "orange",
+    "colorText": "Orange-red with a fine yellow edge to the petals",
+    "description": "Fragrant orange-red Darwin Hybrid tulip with a fine yellow petal edge, to about 60 cm, flowering mid- to late spring.",
+    "factSource": "https://www.rhs.org.uk/plants/43959/tulipa-ad-rem-4/details",
+    "notes": "Multiple files: sourcePage/author/license fields list values in file order separated by ' | '; see fileCredits.",
+    "fileCredits": [
+      {
+        "file": "ad-rem.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulpe_%27Ad_Rem%27_im_botanischen_Garten_M%C3%BCnchen-Nymphenburg_01.jpg",
+        "author": "Kritzolina",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "file": "ad-rem-2.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulip_Adrem.jpg",
+        "author": "Netha Hussain",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
+    ]
+  },
+  {
+    "slug": "american-dream",
+    "name": "American Dream",
+    "files": [
+      "american-dream.jpg",
+      "american-dream-2.jpg"
+    ],
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulip%C3%A1n,_American_Dream_(01).jpg | https://commons.wikimedia.org/wiki/File:Pruhonice_Dendrologicka_zahrada_tulipan_7.jpg",
+    "author": "Juandev | JiriMatejicek",
+    "license": "CC BY-SA 3.0 | CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0 | https://creativecommons.org/licenses/by-sa/4.0",
+    "group": "Darwin Hybrid",
+    "colorFamily": "bicolor",
+    "colorText": "Yellow flamed with orange-red; colour intensifies as the flower opens",
+    "description": "Darwin Hybrid tulip, to about 50 cm, flowering April–May; its colour becomes more intense as the flowers open.",
+    "factSource": "https://www.rhs.org.uk/plants/290607/tulipa-american-dream-4/details",
+    "notes": "Colour wording partly from visual check of the labelled photos; RHS confirms group and colour intensifying. Multiple files: sourcePage/author/license fields list values in file order separated by ' | '; see fileCredits.",
+    "fileCredits": [
+      {
+        "file": "american-dream.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulip%C3%A1n,_American_Dream_(01).jpg",
+        "author": "Juandev",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      {
+        "file": "american-dream-2.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Pruhonice_Dendrologicka_zahrada_tulipan_7.jpg",
+        "author": "JiriMatejicek",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    ]
+  },
+  {
+    "slug": "apeldoorn",
+    "name": "Apeldoorn",
+    "files": [
+      "apeldoorn.jpg"
+    ],
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulipa_%27Apeldoorn%27,_Jard%C3%ADn_Bot%C3%A1nico_de_M%C3%BAnich,_Alemania,_2013-05-04,_DD_02.jpg",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "group": "Darwin Hybrid",
+    "colorFamily": "red",
+    "colorText": "Cherry/scarlet red with a dark, yellow-edged base",
+    "description": "Classic red Darwin Hybrid tulip; holder of the RHS Award of Garden Merit from the 2026 Single Late, Viridiflora and Darwin Hybrid trial.",
+    "factSource": "https://www.rhs.org.uk/plants/62287/tulipa-apeldoorn-4/details",
+    "notes": "AGM per RHS 2026 trial results page (https://www.rhs.org.uk/plants/trials-awards/plant-trial-results/tulipa-late-single-viridiflora-darwin)."
+  },
+  {
+    "slug": "apeldoorns-elite",
+    "name": "Apeldoorn's Elite",
+    "files": [
+      "apeldoorns-elite.jpg",
+      "apeldoorns-elite-2.jpg"
+    ],
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulipa_%27Apeldoorn_Elite%27_2017_02.jpg | https://commons.wikimedia.org/wiki/File:Tulpe_%27Apeldoorn%27s_Elite%27_im_botanischen_Garten_in_M%C3%BCnchen_01.jpg",
+    "author": "Retired electrician | Kritzolina",
+    "license": "CC0 | CC BY-SA 4.0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en | https://creativecommons.org/licenses/by-sa/4.0",
+    "group": "Darwin Hybrid",
+    "colorFamily": "bicolor",
+    "colorText": "Red feathered over a yellow-edged ground",
+    "description": "Darwin Hybrid tulip (J.S. Verdegaal, 1968), a sport of 'Apeldoorn' with red flowers edged and feathered yellow.",
+    "factSource": "https://www.rhs.org.uk/plants/62288/tulipa-apeldoorns-elite-4/details",
+    "notes": "Breeder/year from Commons file caption (Parc de l'Indépendance, Morges label). Multiple files: sourcePage/author/license fields list values in file order separated by ' | '; see fileCredits. Saved as Commons 1920px-wide rendition (originals were rate-limited): apeldoorns-elite-2.jpg; full-resolution originals available via sourcePage.",
+    "fileCredits": [
+      {
+        "file": "apeldoorns-elite.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulipa_%27Apeldoorn_Elite%27_2017_02.jpg",
+        "author": "Retired electrician",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      {
+        "file": "apeldoorns-elite-2.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulpe_%27Apeldoorn%27s_Elite%27_im_botanischen_Garten_in_M%C3%BCnchen_01.jpg",
+        "author": "Kritzolina",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    ]
+  },
+  {
+    "slug": "apricot-delight",
+    "name": "Apricot Delight",
+    "files": [],
+    "sourcePage": "",
+    "author": "",
+    "license": "",
+    "licenseUrl": "",
+    "group": "Darwin Hybrid",
+    "colorFamily": "apricot",
+    "colorText": "Apricot-peach softening to salmon and pink",
+    "description": "Darwin Hybrid tulip whose apricot-peach blooms soften towards salmon-pink as they mature.",
+    "factSource": "https://www.rhs.org.uk/plants/343518/tulipa-apricot-delight-4/details",
+    "notes": "No CC-licensed photo found (Commons/Openverse). Colour wording from retailers (Farmer Gracy, Promesse de Fleurs); group from RHS (4)."
+  },
+  {
+    "slug": "apricot-impression",
+    "name": "Apricot Impression",
+    "files": [],
+    "sourcePage": "",
+    "author": "",
+    "license": "",
+    "licenseUrl": "",
+    "group": "Darwin Hybrid",
+    "colorFamily": "apricot",
+    "colorText": "Vivid apricot-orange with reddish-pink flaming on the outer petals",
+    "description": "Large-flowered Darwin Hybrid tulip, about 55 cm, flowering mid-spring, with orange flowers flamed reddish-pink on the outer petals.",
+    "factSource": "https://www.rhs.org.uk/plants/147725/tulipa-apricot-impression-4/details",
+    "notes": "Commons has Munich photos labelled 'Apricot Impression' but they show red/pink flowers inconsistent with the verified apricot-orange colour, and a Skagit photo is only 'most likely' this cultivar — not used."
+  },
+  {
+    "slug": "banja-luka",
+    "name": "Banja Luka",
+    "files": [
+      "banja-luka.jpg",
+      "banja-luka-2.jpg"
+    ],
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulipa_%27Banja_Luka%27_2016_01.JPG | https://commons.wikimedia.org/wiki/File:Tulipa_Banja_Luka.jpg",
+    "author": "Retired electrician | Anna reg",
+    "license": "CC0 | CC BY-SA 3.0 AT",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en | https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+    "group": "Darwin Hybrid",
+    "colorFamily": "bicolor",
+    "colorText": "Golden yellow with red flames and edges",
+    "description": "Tall Darwin Hybrid tulip (to about 60 cm) with large buttercup-yellow flowers flamed and edged red.",
+    "factSource": "https://www.rhs.org.uk/plants/212053/tulipa-banja-luka-4/details",
+    "notes": "Multiple files: sourcePage/author/license fields list values in file order separated by ' | '; see fileCredits. Saved as Commons 1920px-wide rendition (originals were rate-limited): banja-luka.jpg, banja-luka-2.jpg; full-resolution originals available via sourcePage.",
+    "fileCredits": [
+      {
+        "file": "banja-luka.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulipa_%27Banja_Luka%27_2016_01.JPG",
+        "author": "Retired electrician",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      {
+        "file": "banja-luka-2.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulipa_Banja_Luka.jpg",
+        "author": "Anna reg",
+        "license": "CC BY-SA 3.0 AT",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en"
+      }
+    ]
+  },
+  {
+    "slug": "beauty-of-apeldoorn",
+    "name": "Beauty of Apeldoorn",
+    "files": [
+      "beauty-of-apeldoorn-2.jpg",
+      "beauty-of-apeldoorn.jpg"
+    ],
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulipa_Beauty_of_Apeldoorn_2017-05-01_9231.jpg | https://commons.wikimedia.org/wiki/File:Tulipan_Darwina_%27Beauty_of_Apeldoorn%27_a1.jpg",
+    "author": "Salicyna | Jerzy Opioła",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "group": "Darwin Hybrid",
+    "colorFamily": "bicolor",
+    "colorText": "Golden orange-yellow streaked and flamed red",
+    "description": "Darwin Hybrid tulip with cup-shaped golden-orange flowers streaked and flamed red; tall stems (about 70 cm in RHS trial).",
+    "factSource": "https://www.rhs.org.uk/plants/73083/tulipa-beauty-of-apeldoorn-4/details",
+    "notes": "RHS plant record code (4) = Darwin Hybrid; the 2026 RHS trial page lists it among Single Late entries — group shown follows the plant record. Multiple files: sourcePage/author/license fields list values in file order separated by ' | '; see fileCredits. Saved as Commons 1920px-wide rendition (originals were rate-limited): beauty-of-apeldoorn.jpg; full-resolution originals available via sourcePage.",
+    "fileCredits": [
+      {
+        "file": "beauty-of-apeldoorn.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulipa_Beauty_of_Apeldoorn_2017-05-01_9231.jpg",
+        "author": "Salicyna",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "file": "beauty-of-apeldoorn-2.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulipan_Darwina_%27Beauty_of_Apeldoorn%27_a1.jpg",
+        "author": "Jerzy Opioła",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    ]
+  },
+  {
+    "slug": "black-hero",
+    "name": "Black Hero",
+    "files": [
+      "black-hero.jpg",
+      "black-hero-2.jpg"
+    ],
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulpe_%27Black_Hero%27_im_botanischen_Garten_in_M%C3%BCnchen_02.jpg | https://commons.wikimedia.org/wiki/File:Tulpe_%27Black_Hero%27_im_botanischen_Garten_in_M%C3%BCnchen_01.jpg",
+    "author": "Kritzolina",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "group": "Double Late",
+    "colorFamily": "black",
+    "colorText": "Glossy very dark maroon-purple",
+    "description": "Double Late (peony) tulip with glossy, dark reddish-purple, almost black double flowers; J. Beerepoot 1975. RHS AGM (2025 trial).",
+    "factSource": "https://www.rhs.org.uk/plants/189337/tulipa-black-hero-11/details",
+    "notes": "Multiple files: sourcePage/author/license fields list values in file order separated by ' | '; see fileCredits. Saved as Commons 1920px-wide rendition (originals were rate-limited): black-hero.jpg, black-hero-2.jpg; full-resolution originals available via sourcePage.",
+    "fileCredits": [
+      {
+        "file": "black-hero.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulpe_%27Black_Hero%27_im_botanischen_Garten_in_M%C3%BCnchen_02.jpg",
+        "author": "Kritzolina",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "file": "black-hero-2.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulpe_%27Black_Hero%27_im_botanischen_Garten_in_M%C3%BCnchen_01.jpg",
+        "author": "Kritzolina",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    ]
+  },
+  {
+    "slug": "carnaval-de-nice",
+    "name": "Carnaval de Nice",
+    "files": [
+      "carnaval-de-nice.jpg"
+    ],
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulipa_carnaval_de_nice.jpg",
+    "author": "Ruff tuff cream puff",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "group": "Double Late",
+    "colorFamily": "bicolor",
+    "colorText": "White flamed and feathered deep red",
+    "description": "Double Late tulip, about 40 cm, with white flowers flamed and feathered deep red; holds the RHS Award of Garden Merit.",
+    "factSource": "https://www.rhs.org.uk/plants/67640/tulipa-carnaval-de-nice-11-v/details",
+    "notes": "Has variegated (white-edged) foliage per RHS code 11/v. Primary photo shows a partly open bud. Saved as Commons 1920px-wide rendition (originals were rate-limited): carnaval-de-nice.jpg; full-resolution originals available via sourcePage."
+  },
+  {
+    "slug": "charming-beauty",
+    "name": "Charming Beauty",
+    "files": [],
+    "sourcePage": "",
+    "author": "",
+    "license": "",
+    "licenseUrl": "",
+    "group": "Double Late",
+    "colorFamily": "apricot",
+    "colorText": "Soft apricot flushed reddish-pink",
+    "description": "Late-flowering double tulip with soft apricot flowers flushed reddish-pink.",
+    "factSource": "https://www.rhs.org.uk/plants/344572/tulipa-charming-beauty-11/details",
+    "notes": "No CC-licensed photo found. Note: it is Double Late, not Double Early."
+  },
+  {
+    "slug": "finola",
+    "name": "Finola",
+    "files": [
+      "finola.jpg",
+      "finola-2.jpg"
+    ],
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Double_Late_Tulip_(Tulipa_Finola).jpg | https://commons.wikimedia.org/wiki/File:Tulpe_%27Finola%27_im_botanischen_Garten_M%C3%BCnchen-Nymphenburg_01.jpg",
+    "author": "InnaTallinn | Kritzolina",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "group": "Double Late",
+    "colorFamily": "pink",
+    "colorText": "White/ivory with deep pink flaming, deepening to rose-pink with age",
+    "description": "Double Late, peony-like tulip about 50 cm tall; white flowers with fine irregular deep pink flaming that deepen to rose-pink as they age.",
+    "factSource": "https://www.rhs.org.uk/plants/241916/tulipa-finola-11/details",
+    "notes": "Multiple files: sourcePage/author/license fields list values in file order separated by ' | '; see fileCredits. Saved as Commons 1920px-wide rendition (originals were rate-limited): finola.jpg, finola-2.jpg; full-resolution originals available via sourcePage.",
+    "fileCredits": [
+      {
+        "file": "finola.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Double_Late_Tulip_(Tulipa_Finola).jpg",
+        "author": "InnaTallinn",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "file": "finola-2.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulpe_%27Finola%27_im_botanischen_Garten_M%C3%BCnchen-Nymphenburg_01.jpg",
+        "author": "Kritzolina",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    ]
+  },
+  {
+    "slug": "creme-upstar",
+    "name": "Creme Upstar",
+    "files": [
+      "creme-upstar-2.jpg",
+      "creme-upstar.jpg"
+    ],
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulpe_%27Creme_Upstar%27_im_botanischen_Garten_in_M%C3%BCnchen_02.jpg | https://commons.wikimedia.org/wiki/File:Tulpe_%27Creme_Upstar%27_im_botanischen_Garten_in_M%C3%BCnchen_03.jpg",
+    "author": "Kritzolina",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "group": "Double Late",
+    "colorFamily": "cream",
+    "colorText": "Cream with rose-pink and primrose-yellow shading",
+    "description": "Double Late peony tulip with very full flowers in cream, rose pink and primrose yellow, the pink deepening with age.",
+    "factSource": "https://www.rhs.org.uk/plants/239099/tulipa-creme-upstar-11/details",
+    "notes": "Registered as 'Crème Upstar'. Commons file descriptions misspell it 'Creme Upstart' but file titles name 'Creme Upstar'. Multiple files: sourcePage/author/license fields list values in file order separated by ' | '; see fileCredits. Saved as Commons 1920px-wide rendition (originals were rate-limited): creme-upstar.jpg, creme-upstar-2.jpg; full-resolution originals available via sourcePage.",
+    "fileCredits": [
+      {
+        "file": "creme-upstar.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulpe_%27Creme_Upstar%27_im_botanischen_Garten_in_M%C3%BCnchen_02.jpg",
+        "author": "Kritzolina",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "file": "creme-upstar-2.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulpe_%27Creme_Upstar%27_im_botanischen_Garten_in_M%C3%BCnchen_03.jpg",
+        "author": "Kritzolina",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    ]
+  },
+  {
+    "slug": "double-beauty-of-apeldoorn",
+    "name": "Double Beauty of Apeldoorn",
+    "files": [
+      "double-beauty-of-apeldoorn.jpg",
+      "double-beauty-of-apeldoorn-2.jpg"
+    ],
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulipa_%27Double_Beauty_of_Apeldoorn%27_2016_03.JPG | https://commons.wikimedia.org/wiki/File:Tulipa_%27Double_Beauty_of_Apeldoorn%27_2016_05.JPG",
+    "author": "Retired electrician",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "group": "Double Late",
+    "colorFamily": "orange",
+    "colorText": "Yellow to golden orange, flecked/streaked red",
+    "description": "Double Late peony-flowered tulip in yellow and golden-orange tones with red streaks.",
+    "factSource": "https://www.bluestoneperennials.com/BTUDB.html",
+    "notes": "No RHS record found; group/colour from retailers (Bluestone, J. Parker's). Group should be confirmed in the KAVB register. Multiple files: sourcePage/author/license fields list values in file order separated by ' | '; see fileCredits. Saved as Commons 1920px-wide rendition (originals were rate-limited): double-beauty-of-apeldoorn.jpg, double-beauty-of-apeldoorn-2.jpg; full-resolution originals available via sourcePage.",
+    "fileCredits": [
+      {
+        "file": "double-beauty-of-apeldoorn.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulipa_%27Double_Beauty_of_Apeldoorn%27_2016_03.JPG",
+        "author": "Retired electrician",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      },
+      {
+        "file": "double-beauty-of-apeldoorn-2.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulipa_%27Double_Beauty_of_Apeldoorn%27_2016_05.JPG",
+        "author": "Retired electrician",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
+    ]
+  },
+  {
+    "slug": "double-gudoshnik",
+    "name": "Double Gudoshnik",
+    "files": [],
+    "sourcePage": "",
+    "author": "",
+    "license": "",
+    "licenseUrl": "",
+    "group": "Double Late",
+    "colorFamily": "bicolor",
+    "colorText": "Yellow flushed and streaked red/pink",
+    "description": "Double Late tulip, the double form of the Darwin Hybrid 'Gudoshnik'; registered name 'Gudoshnik Double'.",
+    "factSource": "https://www.rhs.org.uk/plants/525739/tulipa-gudoshnik-double-11/details",
+    "notes": "Registered as 'Gudoshnik Double' (RHS). No CC photo of the double form found; Commons 'Tulipa Gudoshnik.jpg' shows the single Darwin Hybrid, not used. Colour from retailer (Fedco) — verify."
+  },
+  {
+    "slug": "gabriella-double",
+    "name": "Gabriella Double",
+    "files": [
+      "gabriella-double.jpg"
+    ],
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulip_Gabriella_Double.jpg",
+    "author": "Netha Hussain",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "group": "Double Late",
+    "colorFamily": "pink",
+    "colorText": "Soft pale pink / blush peony-type double",
+    "description": "Double Late tulip with soft pink, peony-type blooms, about 45 cm, flowering April–May.",
+    "factSource": "https://tulipstore.eu/en/go/product/121168670",
+    "notes": "Name confirmed as 'Gabriella Double' by a Keukenhof garden label visible in the photo and by retailer listings; no RHS/KAVB record found. Distinct from the single Triumph 'Gabriella'. Group from retailer only. Saved as Commons 1920px-wide rendition (originals were rate-limited): gabriella-double.jpg; full-resolution originals available via sourcePage."
+  },
+  {
+    "slug": "givenchy",
+    "name": "Givenchy",
+    "files": [],
+    "sourcePage": "",
+    "author": "",
+    "license": "",
+    "licenseUrl": "",
+    "group": "",
+    "colorFamily": "",
+    "colorText": "",
+    "description": "",
+    "factSource": "",
+    "notes": "Could not verify any tulip cultivar of this name (searched RHS, retailers, Commons, Openverse). Group/colour unknown — confirm with supplier. No photo."
+  },
+  {
+    "slug": "granny-award",
+    "name": "Granny Award",
+    "files": [],
+    "sourcePage": "",
+    "author": "",
+    "license": "",
+    "licenseUrl": "",
+    "group": "Double Late",
+    "colorFamily": "bicolor",
+    "colorText": "Yellow flushed yellow-orange with a pink blush",
+    "description": "Double Late tulip about 40 cm with loose, peony-shaped flowers of yellow flushed orange with a pink blush.",
+    "factSource": "https://www.rhs.org.uk/plants/258097/tulipa-granny-award-11/details",
+    "notes": "No CC-licensed photo found. colorFamily 'bicolor' chosen for yellow/orange/pink blend; retailers vary (cream-yellow tinted orange)."
+  },
+  {
+    "slug": "margarita",
+    "name": "Margarita",
+    "files": [],
+    "sourcePage": "",
+    "author": "",
+    "license": "",
+    "licenseUrl": "",
+    "group": "Double Early",
+    "colorFamily": "purple",
+    "colorText": "Magenta to purple-pink, paler at the scalloped edges",
+    "description": "Double Early tulip with full, rose-like magenta-purple flowers, about 40 cm.",
+    "factSource": "https://www.rhs.org.uk/plants/243068/tulipa-margarita-2/details",
+    "notes": "Commons 'Margarita Tulip.jpg' (Brooklyn Botanic Garden) shows the label but a mixed bed with dark maroon doubles and pale pink tulips; cannot be sure which flowers are 'Margarita' — not used."
+  },
+  {
+    "slug": "mount-tacoma",
+    "name": "Mount Tacoma",
+    "files": [
+      "mount-tacoma.jpg",
+      "mount-tacoma-2.jpg"
+    ],
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulipa_%27Mount_Tacoma%27_2023-05-05_02.jpg | https://commons.wikimedia.org/wiki/File:Tulpe_%27Mount_Tacoma%27_im_botanischen_Garten_M%C3%BCnchen-Nymphenburg.jpg",
+    "author": "Agnieszka Kwiecień, Nova | Kritzolina",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "group": "Double Late",
+    "colorFamily": "white",
+    "colorText": "White, occasionally touched pale yellow-green",
+    "description": "Double Late tulip, about 45 cm, with peony-like white flowers occasionally touched pale yellow-green.",
+    "factSource": "https://www.rhs.org.uk/plants/80133/tulipa-mount-tacoma-11/details",
+    "notes": "Multiple files: sourcePage/author/license fields list values in file order separated by ' | '; see fileCredits. Saved as Commons 1920px-wide rendition (originals were rate-limited): mount-tacoma.jpg, mount-tacoma-2.jpg; full-resolution originals available via sourcePage.",
+    "fileCredits": [
+      {
+        "file": "mount-tacoma.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulipa_%27Mount_Tacoma%27_2023-05-05_02.jpg",
+        "author": "Agnieszka Kwiecień, Nova",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "file": "mount-tacoma-2.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulpe_%27Mount_Tacoma%27_im_botanischen_Garten_M%C3%BCnchen-Nymphenburg.jpg",
+        "author": "Kritzolina",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    ]
+  },
+  {
+    "slug": "uncle-tom",
+    "name": "Uncle Tom",
+    "files": [],
+    "sourcePage": "",
+    "author": "",
+    "license": "",
+    "licenseUrl": "",
+    "group": "Double Late",
+    "colorFamily": "red",
+    "colorText": "Deep crimson / maroon red",
+    "description": "Double Late tulip, about 50 cm, with peony-like deep crimson-red flowers in late spring.",
+    "factSource": "https://www.rhs.org.uk/plants/95307/tulipa-uncle-tom-11/details",
+    "notes": "No CC-licensed photo explicitly identified as this cultivar."
+  },
+  {
+    "slug": "upstar",
+    "name": "Upstar",
+    "files": [],
+    "sourcePage": "",
+    "author": "",
+    "license": "",
+    "licenseUrl": "",
+    "group": "Double Late",
+    "colorFamily": "pink",
+    "colorText": "White brushed with pink at the edges",
+    "description": "Late-flowering double tulip with white flowers brushed pink at the edges.",
+    "factSource": "https://www.rhs.org.uk/plants/207084/tulipa-upstar-11/details",
+    "notes": "No CC-licensed photo found (Commons 'Upstar' hits are 'Creme Upstar'). colorFamily may be 'white' depending on preference."
+  },
+  {
+    "slug": "yellow-mountain",
+    "name": "Yellow Mountain",
+    "files": [
+      "yellow-mountain.jpg",
+      "yellow-mountain-2.jpg"
+    ],
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulpe_%22Yellow_Mountain%22_im_botanischen_Garten_in_M%C3%BCnchen_02.jpg | https://commons.wikimedia.org/wiki/File:Tulpe_%22Yellow_Mountain%22_im_botanischen_Garten_in_M%C3%BCnchen_03.jpg",
+    "author": "Kritzolina",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "group": "Double Late",
+    "colorFamily": "yellow",
+    "colorText": "Soft buttery/pale yellow",
+    "description": "Double Late peony tulip with large, soft yellow flowers.",
+    "factSource": "https://www.chicagobotanic.org/plant-information/plant-finder/tulipa-yellow-mountain-double-late-tulip",
+    "notes": "No RHS record found; group from Chicago Botanic Garden, colour from retailer and visual check of labelled Munich photos. Multiple files: sourcePage/author/license fields list values in file order separated by ' | '; see fileCredits. Saved as Commons 1920px-wide rendition (originals were rate-limited): yellow-mountain.jpg, yellow-mountain-2.jpg; full-resolution originals available via sourcePage.",
+    "fileCredits": [
+      {
+        "file": "yellow-mountain.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulpe_%22Yellow_Mountain%22_im_botanischen_Garten_in_M%C3%BCnchen_02.jpg",
+        "author": "Kritzolina",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "file": "yellow-mountain-2.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulpe_%22Yellow_Mountain%22_im_botanischen_Garten_in_M%C3%BCnchen_03.jpg",
+        "author": "Kritzolina",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    ]
+  },
+  {
+    "slug": "brest",
+    "name": "Brest",
+    "files": [],
+    "sourcePage": "",
+    "author": "",
+    "license": "",
+    "licenseUrl": "",
+    "group": "Fringed",
+    "colorFamily": "bicolor",
+    "colorText": "Red with a white fringed edge (double)",
+    "description": "Double-flowered fringed tulip with red petals and finely fringed, almost white edges, flowering late spring.",
+    "factSource": "https://www.promessedefleurs.ie/spring-bulbs/tulips/tulips-by-variety/fringed-or-dentate-tulips/tulipa-brest-fringed-tulip.html",
+    "notes": "Not a Triumph. Sold as 'double fringed'; official KAVB group not confirmed (Fringed group assumed). No CC photo found."
+  },
+  {
+    "slug": "queen-of-night",
+    "name": "Queen of Night",
+    "files": [
+      "queen-of-night.jpg",
+      "queen-of-night-2.jpg"
+    ],
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulipa_Queen_of_night_Jdp.jpg | https://commons.wikimedia.org/wiki/File:Tulipa_%27Queen_of_Night%27_kz01.jpg",
+    "author": "Jebulon | Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 3.0 | CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0 | https://creativecommons.org/licenses/by/4.0",
+    "group": "Single Late",
+    "colorFamily": "black",
+    "colorText": "Glossy, very deep maroon-purple",
+    "description": "Single Late tulip, about 60 cm, with glossy deep purple-maroon goblet flowers; RHS AGM (2026 trial).",
+    "factSource": "https://www.rhs.org.uk/plants/trials-awards/plant-trial-results/tulipa-late-single-viridiflora-darwin",
+    "notes": "Multiple files: sourcePage/author/license fields list values in file order separated by ' | '; see fileCredits. Saved as Commons 1920px-wide rendition (originals were rate-limited): queen-of-night.jpg, queen-of-night-2.jpg; full-resolution originals available via sourcePage.",
+    "fileCredits": [
+      {
+        "file": "queen-of-night.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulipa_Queen_of_night_Jdp.jpg",
+        "author": "Jebulon",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      {
+        "file": "queen-of-night-2.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulipa_%27Queen_of_Night%27_kz01.jpg",
+        "author": "Krzysztof Ziarnek, Kenraiz",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
+    ]
+  },
+  {
+    "slug": "strong-gold",
+    "name": "Strong Gold",
+    "files": [
+      "strong-gold.jpg",
+      "strong-gold-2.jpg"
+    ],
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulpe_%27Strong_Gold%27_im_botanischen_Garten_in_M%C3%BCnchen_01.jpg | https://commons.wikimedia.org/wiki/File:Tulpe_%27Strong_Gold%27_im_botanischen_Garten_in_M%C3%BCnchen_02.jpg",
+    "author": "Kritzolina",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "group": "Triumph",
+    "colorFamily": "yellow",
+    "colorText": "Clear canary/golden yellow",
+    "description": "Triumph tulip with solid yellow flowers (introduced 1989), about 40–45 cm, flowering mid-spring.",
+    "factSource": "https://www.rhs.org.uk/plants/155532/tulipa-strong-gold-3/details",
+    "notes": "Introduction year from retailer (John Scheepers). Multiple files: sourcePage/author/license fields list values in file order separated by ' | '; see fileCredits. Saved as Commons 1920px-wide rendition (originals were rate-limited): strong-gold.jpg, strong-gold-2.jpg; full-resolution originals available via sourcePage.",
+    "fileCredits": [
+      {
+        "file": "strong-gold.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulpe_%27Strong_Gold%27_im_botanischen_Garten_in_M%C3%BCnchen_01.jpg",
+        "author": "Kritzolina",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "file": "strong-gold-2.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulpe_%27Strong_Gold%27_im_botanischen_Garten_in_M%C3%BCnchen_02.jpg",
+        "author": "Kritzolina",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    ]
+  },
+  {
+    "slug": "negrita",
+    "name": "Negrita",
+    "files": [
+      "negrita.jpg",
+      "negrita-2.jpg"
+    ],
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulipa_Negrita.jpg | https://commons.wikimedia.org/wiki/File:Negrita_tulip.jpg",
+    "author": "Anna reg | Cillas",
+    "license": "CC BY-SA 3.0 AT | CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en | https://creativecommons.org/licenses/by-sa/4.0",
+    "group": "Triumph",
+    "colorFamily": "purple",
+    "colorText": "Purple-magenta (deep purple-violet)",
+    "description": "Triumph tulip, about 40 cm, with purple-magenta goblet-shaped flowers in late spring.",
+    "factSource": "https://www.rhs.org.uk/plants/74898/tulipa-negrita-3/details",
+    "notes": "Multiple files: sourcePage/author/license fields list values in file order separated by ' | '; see fileCredits. Saved as Commons 1920px-wide rendition (originals were rate-limited): negrita.jpg, negrita-2.jpg; full-resolution originals available via sourcePage.",
+    "fileCredits": [
+      {
+        "file": "negrita.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulipa_Negrita.jpg",
+        "author": "Anna reg",
+        "license": "CC BY-SA 3.0 AT",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en"
+      },
+      {
+        "file": "negrita-2.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Negrita_tulip.jpg",
+        "author": "Cillas",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    ]
+  },
+  {
+    "slug": "purple-prince",
+    "name": "Purple Prince",
+    "files": [
+      "purple-prince-cropped.jpg"
+    ],
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Kyoto_Botanical_Gardens_(7183467334).jpg",
+    "author": "KimonBerlin",
+    "license": "CC BY-SA 2.0 (cropped)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "group": "Single Early",
+    "colorFamily": "purple",
+    "colorText": "Deep plum-purple with lilac flames",
+    "description": "Single Early tulip, about 35 cm, with deep purple flowers flamed lilac, flowering in April.",
+    "factSource": "https://www.rhs.org.uk/plants/182921/tulipa-purple-prince-1/details",
+    "notes": "Two different cultivars share this name: the widely traded Single Early 'Purple Prince' (RHS code 1) and a Single Late 'Purple Prince' (RHS code 5, lilac-purple with yellow base, ~50 cm). Facts given are for the Single Early. Photo (Kyoto Botanical Garden, author caption 'Tulip \"Purple Prince\" (front)'): only the purple front row is 'Purple Prince' — the cream doubles behind are another cultivar; which of the two homonyms is shown cannot be confirmed. Saved as Commons 1920px-wide rendition (originals were rate-limited): purple-prince.jpg; full-resolution originals available via sourcePage. Image cropped to the front row of Purple Prince for this site."
+  },
+  {
+    "slug": "leen-van-der-mark",
+    "name": "Leen van der Mark",
+    "files": [
+      "leen-van-der-mark.jpg",
+      "leen-van-der-mark-2.jpg"
+    ],
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulpe_%27Leen_van_der_Mark%27_im_botanischen_Garten_in_M%C3%BCnchen_01.jpg | https://commons.wikimedia.org/wiki/File:Tulipa_Leen_Van_Der_Mark.jpg",
+    "author": "Kritzolina | Cliff from Arlington, Virginia, USA",
+    "license": "CC BY-SA 4.0 | CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0 | https://creativecommons.org/licenses/by/2.0",
+    "group": "Triumph",
+    "colorFamily": "bicolor",
+    "colorText": "Cherry/cardinal red with a white (initially pale yellow) edge",
+    "description": "Triumph tulip, 40–50 cm, with red flowers edged white, flowering April.",
+    "factSource": "https://www.gardenia.net/plant/tulipa-leen-van-der-mark-triumph-tulip",
+    "notes": "RHS has only a stub ('Len van der Mark', unresolved). Group/colour from retailers (Gardenia, Promesse de Fleurs, Green Garden). Multiple files: sourcePage/author/license fields list values in file order separated by ' | '; see fileCredits. Saved as Commons 1920px-wide rendition (originals were rate-limited): leen-van-der-mark.jpg; full-resolution originals available via sourcePage.",
+    "fileCredits": [
+      {
+        "file": "leen-van-der-mark.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulpe_%27Leen_van_der_Mark%27_im_botanischen_Garten_in_M%C3%BCnchen_01.jpg",
+        "author": "Kritzolina",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "file": "leen-van-der-mark-2.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulipa_Leen_Van_Der_Mark.jpg",
+        "author": "Cliff from Arlington, Virginia, USA",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
+    ]
+  },
+  {
+    "slug": "white-triumphator",
+    "name": "White Triumphator",
+    "files": [
+      "white-triumphator.jpg",
+      "white-triumphator-2.jpg"
+    ],
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulpe_%22White_Triumphator%22_im_botanischen_Garten_in_M%C3%BCnchen_02.jpg | https://commons.wikimedia.org/wiki/File:White-Triumphator-1.jpg",
+    "author": "Kritzolina | MartinThoma",
+    "license": "CC BY-SA 4.0 | CC0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0 | http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "group": "Lily-flowered",
+    "colorFamily": "white",
+    "colorText": "Pure white",
+    "description": "Lily-flowered tulip, about 60 cm, with pure white flowers with pointed, recurved petals (van Tubergen 1942); RHS AGM.",
+    "factSource": "https://www.rhs.org.uk/plants/74184/tulipa-white-triumphator-6/details",
+    "notes": "Multiple files: sourcePage/author/license fields list values in file order separated by ' | '; see fileCredits. Saved as Commons 1920px-wide rendition (originals were rate-limited): white-triumphator.jpg, white-triumphator-2.jpg; full-resolution originals available via sourcePage.",
+    "fileCredits": [
+      {
+        "file": "white-triumphator.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulpe_%22White_Triumphator%22_im_botanischen_Garten_in_M%C3%BCnchen_02.jpg",
+        "author": "Kritzolina",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "file": "white-triumphator-2.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:White-Triumphator-1.jpg",
+        "author": "MartinThoma",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
+    ]
+  }
+]

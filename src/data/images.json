@@ -1,0 +1,488 @@
+{
+  "varieties": {
+    "strong-gold": [
+      {
+        "base": "/img/v/strong-gold",
+        "w": 1920,
+        "h": 2880,
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "lqip": "data:image/webp;base64,UklGRmABAABXRUJQVlA4IFQBAACwBwCdASoUAB4APu1iqU2ppaOiMAgBMB2JbACdMuz8p+zMJq6uGAOQGUDDBNFCONbOfyZp+qST8nKlWo4pkdoaUM9KHtAAAP0yzFtvDRSLlBaNNpxzGn07MZCrIGjnLTzxQmOAAo5IuDPfPqW6jXtzJsyhyTxAELuQZgVaCf0sy0rf0JpmIImT6tx46G1CTHkhXy7ed2mfk3+g3s6RUwkxJN51nIGB/U72yK7whvbOg3T+IU/N8/1XAnvsT7/U3tKbJmv4PbG5V9HAtHvazzupvFNFbz4z69VlxGBXhlrCv5rEzpTDlv8+qLcLfuC9VN/x2fAkWLLOkcZLVrM48CW5G118Kvy6AkH0JtTSucFbzFpSaJDcbDs1VxMjoJaFXxTVqLpx4jO1oy77EEYSg3wrUQb5QR0OlMEHm3U/+H+2XO6/jEJ9BYd+jkxOi/4tWYuIuAAA",
+        "credit": {
+          "author": "Kritzolina",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Tulpe_%27Strong_Gold%27_im_botanischen_Garten_in_M%C3%BCnchen_01.jpg"
+        }
+      },
+      {
+        "base": "/img/v/strong-gold-2",
+        "w": 1920,
+        "h": 1280,
+        "widths": [
+          480,
+          960,
+          1600
+        ],
+        "lqip": "data:image/webp;base64,UklGRugAAABXRUJQVlA4INwAAABwBACdASoUAA0APu1iqU2ppaOiMAgBMB2JbAC0+fgDDys6VWOMIm5NOEaDWAD9aped1iuWHrteS8DlXzRyfRR5sARkC09QbnxUU9UaRKI0vAicMsLYr833HEMh3R6hElH+U3UX3WaPBBKI24X+fYrfxKDwO3qiG8PfAUenIfr2gu3uAy1Fd+WsS9gdGbrj5/Hkb08U/8ZoCFUAaqPr7zj3j9QTbdNx3zpfNB8s1BZcv7dCvfXLS6714SbzYK9wHtfwaeDWE81YygW7Z+VQ+ry+uN010+6oj71kSAAA",
+        "credit": {
+          "author": "Kritzolina",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Tulpe_%27Strong_Gold%27_im_botanischen_Garten_in_M%C3%BCnchen_02.jpg"
+        }
+      }
+    ],
+    "davenport": [
+      {
+        "base": "/img/season/davenport",
+        "w": 1600,
+        "h": 1060,
+        "widths": [
+          480,
+          960
+        ],
+        "webpOnly": true,
+        "lqip": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAADwAwCdASoYABAAPtFUo0uoJKMhsAgBABoJbACdL1yBAnOTl3Wk3EDAAP46mjbLigFGzqMmUV7KSz4V+SpN/36YMAB566z/gmu75RE+VouRT5bBPDHyCiiljCHb8ch1WbribxYxkP7KapDkzyNB6yqDwRuQ189WYQ7IWzg4eRIMvh5UboU/0qM+1GiEqrJoLAZqSeswhv/66Si5sI+h2MzFFvaqEkYdA2IFAzkd07wh6VHgMM9n3ofPrQ0dZ0gA",
+        "credit": {
+          "author": "Dinkum",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Tulipe_%27Davenport%27.jpg"
+        }
+      }
+    ],
+    "jumbo-pink": [
+      {
+        "base": "/img/season/jumbo-pink",
+        "w": 1400,
+        "h": 1050,
+        "widths": [
+          480,
+          960
+        ],
+        "webpOnly": true,
+        "lqip": "data:image/webp;base64,UklGRu4AAABXRUJQVlA4IOIAAAAQBgCdASoYABIAPtFcpk6oJSMiKAqpABoJYgCdMxENjbdoB+NfBLN6anyo21OiU6TyX4DbV7pB7UAA/eObPzg/1SYMJzhoN2cQSR1NONXZ6VwGRa6EioiNLCbsAVF2KVKXPng4l4CBMyuTkFd7BcdJIqjlFhw61Z5DsHoVCCcjTZ2HgbMtat9fT/y/fpR2Fel2aDUX1rwgGLEbvqbB4m6qq1daoUr4PJ+kD/R9VAuuxEijVzTJCmmbHqnnv0SuxzfyUPFi0OMdtkSFWvmeNbZUQY7JjurPKwS3GiaATk+uYgAA",
+        "credit": {
+          "author": "Екатерина Борисова",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Tulip_festival_2017_on_Yelagin_Island._Jumbo_Pink.jpg"
+        }
+      }
+    ],
+    "lalibela": [
+      {
+        "base": "/img/season/lalibela",
+        "w": 960,
+        "h": 1280,
+        "widths": [
+          480,
+          960
+        ],
+        "webpOnly": true,
+        "lqip": "data:image/webp;base64,UklGRhABAABXRUJQVlA4IAQBAACQBgCdASoYACAAPtFWpUwoJKOiKA1RABoJbACdMtVBf6rcr23Xczs3gubk+2tYjNJ0M7zIbU1tcZkkEFHQAP7rzgHnCY3PvP0QC2/ynftgDevZF/+XFmwXv/2h8b/Qc/BNAzfAv+VR8vx/xHlb+9fn9qTKQDZtbQkBIpf+LZ3EqoiJ/8Dkvx/vp7v/Rd/3lmVuvwxHjyFIJgi6McdvKnJJJpvQyL8ggxA8F6jsKJPz8fi5/P7g/14JdtG4qZr+YGIiU/2rS92zib9iUOmu6E7LwmeqaA5nIjJor+8in/kMaZyoMq3bTz+so/OJOzuO/TpMs2pj+f+ex/x7B/Ry6w7/ddeAAA==",
+        "credit": {
+          "author": "Alfvanbeem",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Tulipa_Lalibela.jpg"
+        }
+      }
+    ],
+    "laptop": [
+      {
+        "base": "/img/season/laptop",
+        "w": 1400,
+        "h": 937,
+        "widths": [
+          480,
+          960
+        ],
+        "webpOnly": true,
+        "lqip": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAABQBACdASoYABAAPtFUo0uoJKMhsAgBABoJagCdMoAlwBhwm0t2g8C7RFc8AP4c3o2dGefDJzccSV2khl4V3NzTbMf4iZqpdoqEcZeeI/O54a/Xw4ImmvPJVMnI7MLa36ysXa1S9vCmCAzDua5ilI8wkuim6x32VyMAS5UfD65rrgVtxauTpvypfQkTjBuwL2UnjHJh0kknv1vQovruQ+d3Csd3Xo1Z3mgoWPZ5MJF/+UgcAAA=",
+        "credit": {
+          "author": "Хомелка",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Tulipa_%27Laptop%27.jpg"
+        }
+      }
+    ],
+    "librije": [
+      {
+        "base": "/img/season/librije",
+        "w": 1400,
+        "h": 1050,
+        "widths": [
+          480,
+          960
+        ],
+        "webpOnly": true,
+        "lqip": "data:image/webp;base64,UklGRjYBAABXRUJQVlA4ICoBAADwBQCdASoYABIAPtFepU6oJSMiKAqpABoJYwCpJ2aO2Jtn26i27inqHJxfpetZY1ZFCQG3O0PISgD2aPfky75Kj5HDRzUnxQPuFvCuLh2gBPz1qYlrxKyxOssybbCY9exHycte7Oo+bBCb5ykIhT4u1GD4Bn88m6bhiPIK2UHW95OeNKehyKe8MB+XWeZFWx2xNDSLfgjrmgithVNgUQBdmj9vCc7cAy3emm2wMziAV8z1wmOhLyXcKkNWWXSTfT2JIjZcFOxrbr8wo3qnZzQG374NYHqX3uh11tFFEAUmQA+AvrghghGFcR/shkfw2ppKwqMMOSRbULa20Yf630ep3RQ4T56Tp1elT65BkpTaaD1xpotrffm1niczBgVo6iYzIjyK/+k9gAAA",
+        "credit": {
+          "author": "Netha Hussain",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Tulip_Librje.jpg"
+        }
+      }
+    ],
+    "mango-charm": [
+      {
+        "base": "/img/season/mango-charm",
+        "w": 933,
+        "h": 1400,
+        "widths": [
+          480,
+          933
+        ],
+        "webpOnly": true,
+        "lqip": "data:image/webp;base64,UklGRlwBAABXRUJQVlA4IFABAADwCACdASoYACQAPtFYpEwoJSOiKqwBABoJbACdMoSEVIEsBy/5dg3zNNU0yIaqX/E4h19wH8+SUaDEAXYICE91RlIXKN+OU1z/8kdxDpPQ0ADiMgsv1T/kfRdRk4Lo5zUSZ2733UFvBmBnXdmzzHVWGL3+N4UrW8w/hHdrhh5FcId7PQGXrq0L1Q6CdZ3DUdSFcKtCj8e/SKkPFoS8XGiCEaxzVvx3atUYVSn2QCGzXrE5k/kM6LsQ0XlJsOeTrpqHsBiWf9nwMXBq4gXca7NVe+sH1hNktYl2hC+OQKp8brrxeq5eLsiLYrBDUvMwf9NXSh4WVGsK09luiFb1nwqZOLZsMd38SZYG2o8jciID3gNgryk76FbMzlnztbtBclQkCktF+NzGC8ErD+iLOftovnJjFbWyHwXAvnNyEvefiuFIStBnrAWLAN+bQhdBUAA=",
+        "credit": {
+          "author": "Kritzolina",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Tulpe_%27Mango_Charm%27_im_botanischen_Garten_M%C3%BCnchen-Nymphenburg_02.jpg"
+        }
+      }
+    ],
+    "royal-virgin": [
+      {
+        "base": "/img/season/royal-virgin",
+        "w": 3648,
+        "h": 2736,
+        "widths": [
+          480,
+          960
+        ],
+        "webpOnly": true,
+        "lqip": "data:image/webp;base64,UklGRhIBAABXRUJQVlA4IAYBAABwBQCdASoYABIAPtFepE6oJSMiKAqpABoJZwAFEB7WhIj1mKjWmOGklDAfXuvfCvWw1L1gAP62+l6qQKcrbe3nH6zPF739lhSbvJ5FQODKnS73PJ2NTXfWTY8F+wHPF/L+3tJZN6eQ2FSKzfeXG3GRClOPJcOqzgwkctwygHKgXlt8nEhNGwTi0hGdRoYOTxjEKpRJdBt5UJbhuXLYN+mfFzhDiPuub6hxXlNvuwJJjxSXaWaggcRwrYxqFFWQAIzOUgb6KgNkrqsEFHfXfVkLyNNLVUtVe+6Mydj/I2GvP10ALdjMpObGiqLoi6qALah+4UqvU6ys1oZE/+I+KmQyuheAAAAA",
+        "credit": {
+          "author": "Netha Hussain",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Tulip_Royal_Virgin.jpg"
+        }
+      }
+    ],
+    "strong-love": [
+      {
+        "base": "/img/season/strong-love",
+        "w": 4024,
+        "h": 6048,
+        "widths": [
+          480,
+          960
+        ],
+        "webpOnly": true,
+        "lqip": "data:image/webp;base64,UklGRgoCAABXRUJQVlA4IP4BAADwCQCdASoYACQAPtFUpkuoJKOhqqwBABoJbACdMoSAmT/sLuB5Zb2DnmbJRfFFbtgBpRGcgwmwrFd91MwCsWS7z306qgYEFyt5ZW3PQny2vW0CVnqwmK0AAM4cenBa3SebUnzlcoU75msz20UrsEpKi5U24c51g8v2GyIQm7PnGoaP+KAOgGMdr+lkOCx5yWtc2dUbBF+jqsp236f9bYr916b4ansbUA3+/mUexb1queRf/P/PISvNwtxAxMiwjE9GiUO6p/ste3NKNVvULPMPtvCvCsamCSoAqwPi1Oy2dSCsZyvOKY7JlJv3fXusH/huPbvf5z6m6HIodzl0flh+47Ooah/zbh/U3xApk0BknRpy34XqUAZrs8pwrWClEDNPN7gdjoQj91ibVjJQ6i2qhgU1XyW2tBu1POaG1ZG8Up1UzjexclL9txFZgM3+VAZ+LoI9vN496ENGkF4PXcK6EtaCoo/anfRNJjzZzzNgf9d69aC1KIrft5m6iXAeocIrID+nnKg/CWvEACzRVHjlimUZ/X3AXLHB4I/5sl+ID+ulsQan/6dMyOWgdJpn0EFRmv+O8Iy6qCKdvNNYX+pzOjpXRCq2ByT5c7U1kLjmenJwJ8h7rLHJTFkE8CJsljRvVXEVFUaOjWw9lCSDTW7dtvu0fMsTS0MP9zq6AAA=",
+        "credit": {
+          "author": "Michael Gaylard",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Tulip_-_Triumph_Tulip_-_Strong_Love.jpg"
+        }
+      }
+    ],
+    "tresor": [
+      {
+        "base": "/img/season/tresor",
+        "w": 2207,
+        "h": 1314,
+        "widths": [
+          480,
+          960
+        ],
+        "webpOnly": true,
+        "lqip": "data:image/webp;base64,UklGRugAAABXRUJQVlA4INwAAABQBACdASoYAA4APtFUo0uoJKMhsAgBABoJaACdAywTlwnMtDrXbww0pOB0APxoJpYhSi3dmgTfudqe+7DuPOh6cxChbHp697UTzz/cjRp/2IikwdTlFNAVZ9fFbZRp98zzuJ3DfgGTaRa7XuxQE9g6khsm2m9XSfoh2g1EYdrv7YRV9FMGaJf49fi7AfSsgm7uWWWLf0gpR2fuGNSc7ORBFo/Qy+iI3e/IlydSG/prS3tWSa5G67PXGlG+LwKN9MrkwYZiiNqdWgpUjsONrCGpNpNIgPCI9fHAqAAA",
+        "credit": {
+          "author": "Netha Hussain",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Tulip_Tresor.jpg"
+        }
+      }
+    ]
+  },
+  "greenhouse": {
+    "hero": {
+      "base": "/img/g/hero",
+      "w": 2800,
+      "h": 2240,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920,
+        2800
+      ],
+      "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAQBACdASoUABAAPu1iqU2ppaOiMAgBMB2JQBdgA86IVDVXvnsDeQTH8AD1l5icuVtoNOHHdhPsE7bV3eh/kDo0Z3Iwif+Ra4ToQLaB/BMbyIcHV7UrQATkBdg199mmg6nKKNEwf5eMAVsgBt5LT6AA",
+      "alt": "Промышленная стеклянная теплица: симметричные ряды тюльпанов с розовеющими бутонами в чёрных ящиках, центральный проход, стеклянная крыша и металлические фермы над головой.",
+      "credit": {
+        "author": "Dmitry Kharitonov",
+        "license": "Pexels License (free for commercial use, attribution not required)",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "source": "https://www.pexels.com/photo/36106438/"
+      }
+    },
+    "hero-alt1": {
+      "base": "/img/g/hero-alt1",
+      "w": 2800,
+      "h": 2240,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920,
+        2800
+      ],
+      "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAACwBACdASoUABAAPu1iqU2ppaOiMAgBMB2JbACdLwGT/Z/8BwfH+H8grCAb3mpwAP6CoVsk/mfM8ybidbSQhgvuScGf1F3IJ6p4TTMNikwUW0obyERGjT5ZsymuaczIPoXscA5r7uS6eFsINlZAxbJtQE9y6N6zx5QJ8rLNkRirhCZOcDpm/iGasQRqxBB9QHRStnaYgzFUrwnnYAA=",
+      "alt": "Цветущие розовые тюльпаны в теплице, снятые снизу; тёплый свет, позади мягко размыта деревянно-стеклянная кровля.",
+      "credit": {
+        "author": "Dmitry Kharitonov",
+        "license": "Pexels License (free for commercial use, attribution not required)",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "source": "https://www.pexels.com/photo/36237444/"
+      }
+    },
+    "hero-alt2": {
+      "base": "/img/g/hero-alt2",
+      "w": 2800,
+      "h": 1867,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920,
+        2800
+      ],
+      "lqip": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAAAwBACdASoUAA0APu1iqU2ppaOiMAgBMB2JaACdMoADgaK1tejksCRyu4AA3fStwAXySySQIXFD22luRAe1405l8+HdUhoyXS2xdILW7cZWa20Lt0YYM8WL/DC18EiLoa5B2Woi2atPuVG6+4DocwmSELUPwLDqkQAAAA==",
+      "alt": "Широкий вид теплицы: длинный центральный проход между грядами зелёных тюльпанов под стеклянной крышей.",
+      "credit": {
+        "author": "Dmitry Kharitonov",
+        "license": "Pexels License (free for commercial use, attribution not required)",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "source": "https://www.pexels.com/photo/36081125/"
+      }
+    },
+    "greenhouse-wide": {
+      "base": "/img/g/greenhouse-wide",
+      "w": 2800,
+      "h": 1867,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920,
+        2800
+      ],
+      "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAADwAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JaACdEf/gG511FqKA1JDwAP7c/HrbRe5IpR/LH34q1qQ5IOINk1dRxo8hdaDc8xAtrbVKy+2hScwafuK/VXNdXEEhZ07BXr2LqrhQgxYfLDuw3mPiMZ37AqRSD820AAA=",
+      "alt": "Симметричный интерьер теплицы: густые зелёные гряды тюльпанов уходят вдаль под прозрачной каркасной крышей.",
+      "credit": {
+        "author": "Dmitry Kharitonov",
+        "license": "Pexels License (free for commercial use, attribution not required)",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "source": "https://www.pexels.com/photo/36081124/"
+      }
+    },
+    "rows": {
+      "base": "/img/g/rows",
+      "w": 2000,
+      "h": 2667,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920
+      ],
+      "lqip": "data:image/webp;base64,UklGRuAAAABXRUJQVlA4INQAAADwBACdASoUABsAPu1mrE+ppaQiMBgIATAdiWIAnSDSu/0v+AeecFj70LZqaHpdUwAAyXbCYmOGjVshOU+QOTKgTqXgjdjf9mxeyeeq32WUdqKUAgwHKEN2Gk39YH09q3bv94lrvHOOGpFBRTO61Xy/yrFkepamTZtINulDVhJWVhnj/5GP0MT4wUA6S4jNy9Bx/rcd2SUkoV7BfEk9Sfh5RMUVEz9tvdqASOIWdDIVW+c3KAKRE1im4J+oSNiC4hNx1yhK57y25659jmO+FNMeDUAAAA==",
+      "alt": "Плотные ряды оранжевых и розовых бутонов тюльпанов в теплице; на заднем плане — опорная проволока и ящики.",
+      "credit": {
+        "author": "Aleksandra Ivanova (Александра Иванова)",
+        "license": "Pexels License (free for commercial use, attribution not required)",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "source": "https://www.pexels.com/photo/36586771/"
+      }
+    },
+    "cultivation": {
+      "base": "/img/g/cultivation",
+      "w": 2400,
+      "h": 1920,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920,
+        2400
+      ],
+      "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADQAwCdASoUABAAPu1iqU2ppaOiMAgBMB2JQBOgAl6nbRxrWhM5JCgA/uzGV0O+SDw9cZkFnhmszEEXvj42BLsvWgdBYiuIu/B1X34wOA5nT2/DnyAVNlqV7jsGT1qZyLmpihSEveAzIhQ9wAA=",
+      "alt": "Узкий проход между приподнятыми ящиками с выгоночными тюльпанами, снятый с низкой точки; сверху — стеклянная крыша.",
+      "credit": {
+        "author": "Dmitry Kharitonov",
+        "license": "Pexels License (free for commercial use, attribution not required)",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "source": "https://www.pexels.com/photo/36106439/"
+      }
+    },
+    "closeup": {
+      "base": "/img/g/closeup",
+      "w": 2400,
+      "h": 1920,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920,
+        2400
+      ],
+      "lqip": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAADQAwCdASoUABAAPu1iqU2ppaOiMAgBMB2JbACdMoACPHIpnJy1N8AA+N/eA+PSpPkzYhAaKLFN6kgjs2VeJWD4FTlgMiwUU5lu5o/WlEXCkB4SuoBlqxe4IT6uaHJJiexe5Pgj78maPAyE+2KfOeoKA1gwev3RvwfG/g2klxyu2edG25k/WgAA",
+      "alt": "Крупный план розового бутона тюльпана в теплице с малой глубиной резкости; на мягком фоне — листва и конструкция крыши.",
+      "credit": {
+        "author": "Dmitry Kharitonov",
+        "license": "Pexels License (free for commercial use, attribution not required)",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "source": "https://www.pexels.com/photo/36237450/"
+      }
+    },
+    "harvest": {
+      "base": "/img/g/harvest",
+      "w": 2800,
+      "h": 1867,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920,
+        2800
+      ],
+      "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADwAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JQBOgBDo5WUa+Egh0WQUAAPzZHAOE6mMJJfn8ijG55p6NmvX0E9m0eKqIWJ3OeYe4oRLdoQ0MFhGE6233NI0QTVzexXYXbtF0DHX48XTkbRRPI8qB2wAA",
+      "alt": "Деревянный ящик со свежесрезанными красными тюльпанами в проходе теплицы между рядами растущих тюльпанов.",
+      "credit": {
+        "author": "Yura Forrat",
+        "license": "Pexels License (free for commercial use, attribution not required)",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "source": "https://www.pexels.com/photo/8644148/"
+      }
+    },
+    "packaging": {
+      "base": "/img/g/packaging",
+      "w": 2000,
+      "h": 2667,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920
+      ],
+      "lqip": "data:image/webp;base64,UklGRg4BAABXRUJQVlA4IAIBAAAQBgCdASoUABsAPu1mq0+ppSOiMBgIATAdiWoAnTMYTj44B1ihS4xcfqbXMYrXzQYh4z7DCbJ3/KAA/dWUYdXmzCUfayiOCyoEzSMP51OBMpvLfPGuPP1VMRcA1zOTRGjymt73WSDTQgK5KGHeUEjK6QXk6sikKOtVMgoCL0VtE0ZzPL8Wv/K9cVfNxxAr5oUVU2iOpV9MnMyGow8bdYcDUJVox27tqh19AtQycKUGRyzp8f6Yo0eA0TYZAhcpECOy+uoK3ojKwjZeaPryuVwN+CQKirpA+QsjLOOhp9D5k3xIwOsWAlMEyKQED0ffPJWq8gHVi6F9WOH8FaIievAAAAA=",
+      "alt": "Множество букетов тюльпанов в упаковке — розовых, оранжевых, жёлтых и белых, готовых к продаже.",
+      "credit": {
+        "author": "Smntha.Mntsr",
+        "license": "Pexels License (free for commercial use, attribution not required)",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "source": "https://www.pexels.com/photo/37641887/"
+      }
+    },
+    "bunches": {
+      "base": "/img/g/bunches",
+      "w": 2000,
+      "h": 3000,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920
+      ],
+      "lqip": "data:image/webp;base64,UklGRgABAABXRUJQVlA4IPQAAADQBQCdASoUAB4APu1qq08ppiOiMBgIATAdiWwAtQg3yYBd9RSy1aI68ZerkG7OkxzkrzqELPAUAN9cbEwT/aQAbBz3Ygso0iGnrRSF4LWZGiuL4nzwIlW9dGoa6Zrn6tEtP7XA/7UG2qLspqkAYzBSED5lHx5aU4gCPG6DhtbsgvXMFFwee6e43uuOotrmaAgr8L6lA+bhHyCKqdE9tQlE4iT51W5MvHAYOT7M8w8brn4ZV0aSPVkBBWH0juW938kRnemLL5Nftx29zMQ3GrLqiPv+OjzOtasJBQuKpvhsLVr2Mo0sQ6xnpqoQDX3U0zcuhAAA",
+      "alt": "Вид сверху на деревянный ящик, заполненный срезанными красными тюльпанами с зелёными листьями.",
+      "credit": {
+        "author": "Yura Forrat",
+        "license": "Pexels License (free for commercial use, attribution not required)",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "source": "https://www.pexels.com/photo/8644150/"
+      }
+    },
+    "gallery-1": {
+      "base": "/img/g/gallery-1",
+      "w": 2800,
+      "h": 1867,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920,
+        2800
+      ],
+      "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADwAwCdASoUAA0APu1iqk2ppaQiMAgBMB2JZgCdL1yBn3+1uLrEQbAAAP2U67Vk7mnSli0QEtgs28oqCCjhDuKFbV9pzgtu9VwCRe8nut893SfXuIyPfwirdMRN0bbpoBC1lgAA",
+      "alt": "Широкий диагональный вид на обширные участки молодых тюльпанов в старой теплице с деревянно-стальной крышей.",
+      "credit": {
+        "author": "Dmitry Kharitonov",
+        "license": "Pexels License (free for commercial use, attribution not required)",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "source": "https://www.pexels.com/photo/36081127/"
+      }
+    },
+    "gallery-2": {
+      "base": "/img/g/gallery-2",
+      "w": 2400,
+      "h": 1600,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920,
+        2400
+      ],
+      "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAQBACdASoUAA0APu1iqU2ppaOiMAgBMB2JQBOmUI7gAzEvLxPjVjBBEAD+ThReYnKU+qXgfydRRcBpZxX6cK6VU/EhvQnGng+/qO8jshmQRlVN2DrY0Rt37Cqor5xU2fzkHyImf9mund/Je5Wo6iqdn2ibvs6Ja5LkqAAA",
+      "alt": "Деревянный ящик со свежесрезанными фиолетовыми тюльпанами, вид сверху.",
+      "credit": {
+        "author": "Yura Forrat",
+        "license": "Pexels License (free for commercial use, attribution not required)",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "source": "https://www.pexels.com/photo/8644153/"
+      }
+    },
+    "gallery-3": {
+      "base": "/img/g/gallery-3",
+      "w": 2000,
+      "h": 2500,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920
+      ],
+      "lqip": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAAAwBQCdASoUABkAPu1srVIppaQiqAgBMB2JYgDDO2pUEoDUSaPiZSE3x3MomixiTXlVAAD+twk5DP4+g7HMpiju1ssDqodZxnIxpTHx3FQ/RjcC35KKxb6YxN4KTYNVFvZQHClau7TDT3Z1n7Lk7TDtMRd8pl/KBoXdA/IuxdAUdq9AisPtXBC44vwNa8DQ/IkAFNBRxvsx5A/tuWJbgvZrRnolB1HB5kq0Ej5RyHE9KqZbPtggAA==",
+      "alt": "Красно-белый бутон тюльпана крупным планом снизу на фоне освещённой стеклянной крыши теплицы.",
+      "credit": {
+        "author": "Dmitry Kharitonov",
+        "license": "Pexels License (free for commercial use, attribution not required)",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "source": "https://www.pexels.com/photo/36106437/"
+      }
+    },
+    "gallery-4": {
+      "base": "/img/g/gallery-4",
+      "w": 2000,
+      "h": 2667,
+      "widths": [
+        640,
+        960,
+        1280,
+        1920
+      ],
+      "lqip": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAABwBQCdASoUABsAPu1orlCppaQiqAqpMB2JYgC+AvKGeA+8Cq2WFCUz8+ze43/ZwT/zznngAP6yBGCbzZY6Carlr02/gtecHG1sKPK6WwqzKZKOAJDPcE/WIR52eGFou4nA66yqvekj7/lLvKRTgICULPHZoGhUS5aZfixrY5VCzpjhI0UNOdHZbzhmq2kkg4ObUC5AxAMz1F9sObr4yS8EMiijiq++pYAi8SfSy5RApCkG7wOxVg1EiCjT9iBdwxvwAA==",
+      "alt": "Поле закрытых жёлтых бутонов тюльпанов в теплице с мягкой малой глубиной резкости.",
+      "credit": {
+        "author": "Aleksandra Ivanova (Александра Иванова)",
+        "license": "Pexels License (free for commercial use, attribution not required)",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "source": "https://www.pexels.com/photo/36586768/"
+      }
+    }
+  }
+}

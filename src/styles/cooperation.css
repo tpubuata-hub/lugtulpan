@@ -1,0 +1,33 @@
+.pship .pship__terms {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(24px, 3vw, 46px) clamp(36px, 6vw, 100px);
+}
+.pship .pship__terms li {
+  border: none;
+  padding: 0;
+  align-content: start;
+  grid-template-columns: auto 1fr;
+  gap: 12px 20px;
+}
+.pship .pship__terms .benefit__icon {
+  grid-row: span 2;
+  margin: 0;
+  width: 44px;
+  height: 44px;
+  color: var(--raspberry);
+}
+.pship .pship__terms h3 {
+  font-size: clamp(28px, 2.2vw, 36px);
+  line-height: 1.14;
+}
+.pship .pship__terms p {
+  color: #293d32;
+  font-size: clamp(17px, 1.15vw, 19px);
+  line-height: 1.64;
+  max-width: 46ch;
+}
+@media (max-width: 800px) {
+  .pship .pship__terms { grid-template-columns: 1fr }
+  .pship .pship__terms li { gap: 8px 12px }
+  .pship .pship__terms .benefit__icon { width: 30px; height: 30px }
+}
